@@ -5,7 +5,9 @@ SharEx is designed to get support in their lives by people who have reached the 
 
 Within the application, people can share their specific study programs.Also they can follow the work programs of the people who they take their cue from and apply their recommendations.
 If they can apply the program they follow up to a certain level, they can communicate.
-We also added some gamification to the application! As they successfully complete the programs that they follow, they will earn points and level up. 
+We also added some gamification to the application!
+
+As they successfully complete the programs that they follow, they will earn points and level up. 
 If they can apply the program they follow up to a certain level, they can communicate and can ask questions to their mentors.
 
 In addition, There are also groups in the app. 
